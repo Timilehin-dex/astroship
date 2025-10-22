@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Astroship</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alata&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="output.css" />
+    <script src="script.js"></script>
+  </head>
+  <body class="font-[Bricolage_Grotesque]">
+    <header class="max-w-7xl px-5 mx-auto my-5">
+      <nav class="flex justify-between items-center my-5">
+        <a href="" class="text-lg"
+          ><span class="font-bold text-slate-800">Astro</span
+          ><span class="text-slate-500">ship</span></a
+        >
+        <div class="hidden lg:block">
+          <ul class="flex space-x-4">
+            <li
+              class="flex lg:px-3 py-2 items-center text-gray-600 hover:text-gray-900"
+            >
+              <span>Features</span>
+            </li>
+            <li
+              class="flex lg:px-3 py-2 items-center text-gray-600 hover:text-gray-900"
+            >
+              <a href="pricing.html" target="_blank"> <span>Pricing</span></a>
+            </li>
+            <li
+              class="flex lg:px-3 py-2 items-center text-gray-600 hover:text-gray-900"
+            >
+              <a href="about.html" target="_blank"><span>About</span></a>
+            </li>
+            <li
+              class="flex lg:px-3 py-2 items-center text-gray-600 hover:text-gray-900"
+            >
+              <a href="blog.html" target="_blank"><span>Blog</span></a>
+            </li>
+            <li
+              class="flex lg:px-3 py-2 items-center text-gray-600 hover:text-gray-900"
+            >
+              <a href="contact.html" target="_blank"><span>Contact</span></a>
+            </li>
+          </ul>
+        </div>
+        <div class="hidden lg:block">
+          <div class="flex items-center gap-4">
+            <button>Log in</button>
+            <a
+              href=""
+              class="rounded-sm text-center transition focus-visible:ring-2 ring-offset-2 ring-gray-200 px-4 py-2 bg-black text-white hover:bg-gray-800 border-2 border-transparent"
+            >
+              <button>Sign up</button>
+            </a>
+          </div>
+        </div>
+        <div class="lg:hidden">
+          <a
+            href="#"
+            class="cursor-pointer block"
+            id="hamburger"
+            onclick="toggleNav()"
+          >
+            <i class="fa-solid fa-bars"></i
+          ></a>
+          <a
+            href="#"
+            class="cursor-pointer hidden"
+            id="closeIcon"
+            onclick="toggleNav()"
+          >
+            <i class="fa-solid fa-x"></i
+          ></a>
+        </div>
+      </nav>
+      <!-- Mobile Navigation -->
+      <div class="hidden" id="mobileMenu">
+        <ul class="flex flex-col space-x-4">
+          <li
+            class="flex lg:px-3 py-2 items-center text-gray-600 hover:text-gray-900"
+          >
+            <span>Features</span>
+          </li>
+          <li
+            class="flex lg:px-3 py-2 items-center text-gray-600 hover:text-gray-900"
+          >
+            <a href="pricing.html" target="_blank"> <span>Pricing</span></a>
+          </li>
+          <li
+            class="flex lg:px-3 py-2 items-center text-gray-600 hover:text-gray-900"
+          >
+            <a href="about.html" target="_blank"><span>About</span></a>
+          </li>
+          <li
+            class="flex lg:px-3 py-2 items-center text-gray-600 hover:text-gray-900"
+          >
+            <a href="blog.html" target="_blank"><span>Blog</span></a>
+          </li>
+          <li
+            class="flex lg:px-3 py-2 items-center text-gray-600 hover:text-gray-900"
+          >
+            <a href="contact.html" target="_blank"><span>Contact</span></a>
+          </li>
+        </ul>
+        <div class="flex items-center mt-3 gap-4">
+          <a
+            href=""
+            class="rounded-sm text-center transition focus-visible:ring-2 ring-offset-2 ring-gray-200 w-full px-4 py-2 bg-gray-100 hover:bg-gray-200 border-2 border-transparent"
+          >
+            Log in</a
+          >
+          <a
+            href=""
+            class="rounded-sm text-center transition focus-visible:ring-2 ring-offset-2 ring-gray-200 w-full px-4 py-2 bg-black text-white hover:bg-gray-800 border-2 border-transparent"
+            >sign up</a
+          >
+        </div>
+      </div>
+    </header>
+    <main class="max-w-7xl px-5 mx-auto">
+      <section>
+        <div
+          class="grid lg:grid-cols-2 place-items-center pt-16 pb-8 md:pt-12 md:pb-24"
+        >
+          <div>
+            <h1
+              class="text-5xl lg:text-6xl xl:text-7xl font-bold lg:tracking-tight xl:tracking-tighter"
+            >
+              Marketing website done with Astro
+            </h1>
+            <p class="text-lg mt-4 text-slate-600 max-w-xl">
+              Astroship is a starter template for startups, marketing websites &
+              landing pages. Built with Astro.build and TailwindCSS. You can
+              quickly create any website with this starter.
+            </p>
+            <div class="mt-6 flex flex-col sm:flex-row gap-3">
+              <a
+                href=""
+                class="flex justify-center rounded-sm text-center transition focus-visible:ring-2 ring-offset-2 ring-gray-200 px-5 py-2.5 bg-black text-white hover:bg-gray-800 border-2 border-transparent"
+              >
+                <button class="flex gap-1 items-center justify-center">
+                  <i class="fa-solid fa-cloud-arrow-down"></i
+                  ><span>Download for Free</span>
+                </button></a
+              >
+
+              <a
+                href=""
+                class="flex justify-center rounded-sm text-center transition focus-visible:ring-2 ring-offset-2 ring-gray-200 px-5 py-2.5 bg-white border-2 border-black hover:bg-gray-100 text-black"
+              >
+                <button class="flex gap-1 justify-center items-center">
+                  <i class="fa-brands fa-github"></i><span>GitHub Repo</span>
+                </button></a
+              >
+            </div>
+          </div>
+          <div class="py-6 md:order-1 hidden md:block">
+            <img src="images/hero..webp" alt="" />
+          </div>
+        </div>
+      </section>
+      <section class="mt-16 md:mt-0">
+        <h1 class="text-4xl lg:text-5xl font-bold lg:tracking-tight">
+          Everything you need to start a website
+        </h1>
+        <p class="text-lg mt-4 text-slate-600">
+          Astro comes batteries included. It takes the best parts of
+          state-of-the-art tools and adds its own innovations.
+        </p>
+        <div class="grid sm:grid-cols-2 md:grid-cols-3 mt-16 gap-16">
+          <div class="flex gap-4 items-start">
+            <div
+              class="mt-1 bg-black rounded-full p-2 w-8 h-8 flex justify-center items-center text-white"
+            >
+              <i class="fa-solid fa-briefcase"></i>
+            </div>
+            <div>
+              <h3 class="font-semibold text-lg">Bring Your Own Framework</h3>
+              <p class="text-slate-500 mt-2 leading-relaxed">
+                Build your site using React, Svelte, Vue, Preact, web
+                components, or just plain ol' HTML + JavaScript.
+              </p>
+            </div>
+          </div>
+          <div class="flex gap-4 items-start">
+            <div
+              class="mt-1 bg-black rounded-full p-2 w-8 h-8 flex justify-center items-center text-white"
+            >
+              <i class="fa-solid fa-window-maximize"></i>
+            </div>
+            <div>
+              <h3 class="font-semibold text-lg">100% Static HTML, No JS</h3>
+              <p class="text-slate-500 mt-2 leading-relaxed">
+                Astro renders your entire page to static HTML, removing all
+                JavaScript from your final build by default.
+              </p>
+            </div>
+          </div>
+          <div class="flex gap-4 items-start">
+            <div
+              class="mt-1 bg-black rounded-full p-2 w-8 h-8 flex justify-center items-center text-white"
+            >
+              <i class="fa-solid fa-database"></i>
+            </div>
+            <div>
+              <h3 class="font-semibold text-lg">On-Demand Components</h3>
+              <p class="text-slate-500 mt-2 leading-relaxed">
+                Need some JS? Astro can automatically hydrate interactive
+                components when they become visible on the page.
+              </p>
+            </div>
+          </div>
+          <div class="flex gap-4 items-start">
+            <div
+              class="mt-1 bg-black rounded-full p-2 w-8 h-8 flex justify-center items-center text-white"
+            >
+              <i class="fa-solid fa-robot"></i>
+            </div>
+            <div>
+              <h3 class="font-semibold text-lg">Broad Integration</h3>
+              <p class="text-slate-500 mt-2 leading-relaxed">
+                Astro supports TypeScript, Scoped CSS, CSS Modules, Sass,
+                Tailwind, Markdown, MDX, and any other npm packages.
+              </p>
+            </div>
+          </div>
+          <div class="flex gap-4 items-start">
+            <div
+              class="mt-1 bg-black rounded-full p-2 w-8 h-8 flex justify-center items-center text-white"
+            >
+              <i class="fa-solid fa-file"></i>
+            </div>
+            <div>
+              <h3 class="font-semibold text-lg">SEO Enabled</h3>
+              <p class="text-slate-500 mt-2 leading-relaxed">
+                Automatic sitemaps, RSS feeds, pagination and collections take
+                the pain out of SEO and syndication. It just works!
+              </p>
+            </div>
+          </div>
+          <div class="flex gap-4 items-start">
+            <div
+              class="mt-1 bg-black rounded-full p-2 w-8 h-8 flex justify-center items-center text-white"
+            >
+              <i class="fa-solid fa-user"></i>
+            </div>
+            <div>
+              <h3 class="font-semibold text-lg">Community</h3>
+              <p class="text-slate-500 mt-2 leading-relaxed">
+                Astro is an open source project powered by hundreds of
+                contributors making thousands of individual contributions.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="mt-24">
+        <h5 class="text-center text-slate-500">Works with your technologies</h5>
+        <div
+          class="flex gap-8 md:gap-20 items-center justify-center mt-10 flex-wrap"
+        >
+          <img class="size-8 md:size-12" src="images/alpinedotjs.svg" alt="" />
+          <img class="size-8 md:size-12" src="images/astro.svg" alt="" />
+          <img class="size-8 md:size-12" src="images/react.svg" alt="" />
+          <img class="size-8 md:size-12" src="images/svelte.svg" alt="" />
+          <img class="size-8 md:size-12" src="images/tailwind-css.svg" alt="" />
+          <img class="size-8 md:size-12" src="images/vercel.svg" alt="" />
+        </div>
+        <div
+          class="bg-black p-8 md:px-20 md:py-20 mt-20 mx-auto max-w-5xl rounded-lg flex flex-col items-center text-center"
+        >
+          <h1 class="text-white text-4xl md:text-6xl tracking-tight">
+            Build faster websites.
+          </h1>
+          <p class="text-slate-400 mt-4 text-lg md:text-xl">
+            Pull content from anywhere and serve it fast with Astro's next-gen
+            island architecture.
+          </p>
+          <div class="mt-5">
+            <a
+              href=""
+              class="rounded-sm text-center transition focus-visible:ring-2 ring-offset-2 ring-gray-200 px-5 py-2.5 bg-white text-black border-2 border-transparent"
+            >
+              <button>Get Started</button>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="my-20">
+      <p class="text-center text-sm text-slate-500">
+        Copyright © 2025 Astroship. All rights reserved.
+      </p>
+    </footer>
+  </body>
+</html>
